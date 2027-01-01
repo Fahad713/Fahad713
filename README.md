@@ -1,419 +1,120 @@
+<div align="center">
+
 # Hi, I'm Muhammad Fahad 👋
 
-### Full Stack Developer | Open to Diverse Tech Stacks
+### AI/ML Full-Stack Developer
 
-I'm a **Full Stack Developer** with a strong backend focus, experienced in building practical, scalable applications using **C#, .NET, ASP.NET Core, React, TypeScript, Entity Framework Core, and SQL databases**.
+**Backend-focused engineer building practical business software and AI-powered applications.**
 
-My primary strength is backend development, particularly **RESTful APIs, business logic, database design, authentication, authorization, system architecture, and complex workflows**. At the same time, I enjoy working across the full stack and building complete web, mobile, and offline-first applications.
+<img src="./developer-sticker.svg" width="340" alt="Developer sticker showing a laptop with code and the words build, learn, ship" />
 
-I'm not limited to a single technology stack. While **.NET and React** are my strongest areas, I am comfortable exploring and working with different technologies based on the requirements of a project.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-16f2b3?style=for-the-badge&logo=vercel&logoColor=0d1224)](https://fahadsheikh-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-fahad-shahzad-928a74305/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:itsfahadsheikh01@gmail.com)
 
-I enjoy solving complex problems, learning new technologies through real-world projects, and turning ideas into complete working systems.
+📍 Lahore, Pakistan · 🎓 BS Information Technology graduate · 💼 Available immediately
 
----
-
-## 🚀 About Me
-
-* 💻 Full Stack Developer with a **backend-focused** engineering approach
-* 🔧 Strong experience with **C#, .NET 10, ASP.NET Core Web API, ASP.NET Core MVC, Entity Framework Core, and SQL**
-* 🌐 Experienced in building **REST APIs, authentication systems, role-based authorization, and enterprise workflows**
-* ⚛️ Comfortable building modern frontends with **React, TypeScript, JavaScript, and Redux Toolkit**
-* 📱 Experience developing **React Native and offline-first mobile applications**
-* 🏗️ Interested in **Clean Architecture, SOLID principles, maintainable code, and scalable systems**
-* 🗄️ Experienced with **SQL Server, MySQL, SQLite, and MongoDB**
-* 🤖 Interested in **AI integration and intelligent features for real-world applications**
-* 🔄 Experience with **API integration, data synchronization, offline-first systems, and conflict resolution**
-* ☁️ Familiar with **AWS**
-* 🐍 Experience with **Python, NumPy, and Pandas**
-* ☕ Also experienced with **Java, Spring Boot, JSP, and Servlets**
-* 🎓 BSIT — University of the Punjab, Gujranwala
-* 💼 Open to **Full Stack Developer** opportunities
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## About me
+
+I build full-stack systems with a strong focus on backend engineering, clean architecture, and real business workflows. My main stack is **C#, .NET, ASP.NET Core, React, TypeScript, and SQL Server**. I also build applied AI features with local language models, semantic search, retrieval-augmented generation, and optimization tools.
+
+I have enterprise internship experience, **52 completed freelance orders for 34 clients**, and hands-on work across web, mobile, and offline-first applications.
+
+## What I work with
 
 ### Languages
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=csharp\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![C/C++](https://img.shields.io/badge/C%2FC++-00599C?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=sharp&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
-### Backend
+### Backend, frontend & mobile
 
-![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge\&logo=springboot\&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
-![JSP](https://img.shields.io/badge/JSP%20%2F%20Servlets-ED8B00?style=for-the-badge\&logo=java\&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-593D88?style=flat-square&logo=redux&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Java Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-### Frontend & Mobile
+### Data & applied AI
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux%20Toolkit-593D88?style=for-the-badge\&logo=redux\&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![ML.NET](https://img.shields.io/badge/ML.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### Databases
+**Also:** Clean Architecture · SOLID · REST APIs · JWT/RBAC · SignalR · Hangfire · RAG · embeddings · semantic search · Chroma · NumPy · Pandas · Google OR-Tools CP-SAT
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)
+## Featured work
 
-### Architecture & Engineering
+### TalentOS — AI recruitment platform
 
-![REST API](https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT%20Authentication-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-333333?style=for-the-badge)
-![SOLID](https://img.shields.io/badge/SOLID%20Principles-333333?style=for-the-badge)
-![RBAC](https://img.shields.io/badge/Role--Based%20Authorization-333333?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+Built a locally running, multi-tenant recruitment platform with seven modules. It processes resumes asynchronously with Hangfire, Python FastAPI, and local Qwen3 4B inference, then uses embeddings, Chroma, retrieval, and weighted matching to give recruiters evidence-backed candidate results.
 
-### AI & Data
+\`ASP.NET Core\` · \`React\` · \`TypeScript\` · \`SQL Server\` · \`FastAPI\` · \`Qwen3\` · \`Ollama\` · \`Chroma\` · \`RAG\`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
+### GCC-SmartHub — academic ERP
 
-* AI model integration
-* AI-powered recommendation and planning
-* .NET ML model integration
-* Data processing and analysis
-* Intelligent workflow automation
+Led a three-person final-year team building web and mobile workflows for seven roles. Features include admissions, fee management, fingerprint-linked attendance, and timetable generation using ML.NET with OR-Tools CP-SAT.
 
-### Cloud & Other
+\`ASP.NET Core Web API\` · \`React\` · \`React Native\` · \`SQL Server\` · \`ML.NET\` · \`OR-Tools CP-SAT\`
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=white)
+### SkillHire — jobs and freelancing platform
 
-* API Integration
-* Offline-First Architecture
-* Data Synchronization
-* Database Design & Optimization
-* MERN Stack
+Worked in a three-person team on a platform for employers and freelancers. Its skill-based auto-apply matches profiles to listings and can fill and submit applications for up to five jobs.
 
----
+\`ASP.NET Core Web API\` · \`React\` · \`SQL Server\` · \`EF Core\` · \`JWT\` · \`ML.NET\`
 
-# 📌 Featured Projects
+### TripVista — tour management
 
-## 🏫 GCC-SmartHub
+Built a tour booking application with an AI budget planner for day-by-day itineraries and data-based package price suggestions.
 
-### AI-Powered Academic & College Management System
+\`ASP.NET Core MVC\` · \`EF Core\` · \`SQL Server\` · \`ML.NET\` · \`Bootstrap\`
 
-**GCC-SmartHub** is my **Final Year Project**, developed specifically for **Government Graduate College of Commerce**.
+### Factory ERP — offline-first client application
 
-It is a full-stack academic management system designed to cover major college operations including:
+Built two React Native applications for a manufacturing client. The system handles production, purchasing, sales, inventory, ledgers, FIFO costing, and COGS, with local SQLite storage and Google Sheets synchronization. The client uses it in daily operations.
 
-* Academic management
-* Accounts management
-* Library management
-* Security management
-* Student management
-* Attendance
-* Examinations and results
-* Fee management
-* Timetable management
-* Notifications
-* AI-powered features
+\`React Native\` · \`SQLite WAL\` · \`Google Sheets API v4\` · \`Offline-first sync\`
 
-**Technology Stack**
+## Experience
 
-`ASP.NET Core Web API` · `Entity Framework Core` · `SQL Server` · `React` · `TypeScript` · `Redux Toolkit` · `React Native` · `JWT`
+- **Backend Developer Intern — Eratech** · Dec 2024–Mar 2025  
+  Built features across 12 modules in an existing multi-tenant POS/ERP using .NET 8, ASP.NET Core, EF Core, SQL Server, and Clean Architecture. Worked on SignalR sync, query and stored procedure improvements, and Excel import/export with ClosedXML.
+- **Freelance Full-Stack Developer — Fiverr** · 2023–present  
+  Completed 52 orders for 34 clients with a 5/5 overall rating, delivering .NET and Java applications, features, fixes, and integrations.
 
-### Key Engineering Work
+## Education
 
-* Implemented **Clean Architecture** for the backend
-* Developed RESTful APIs for multiple enterprise modules
-* Implemented **JWT authentication and role-based authorization**
-* Designed complex academic and administrative workflows
-* Built automated admission processes
-* Integrated AI-powered functionality into the system
+**BS Information Technology** · University of the Punjab (awarding institution; affiliated college)  
+2022–October 2026 · **CGPA: 3.5/4.0**
 
-### Most Challenging Components
+## Let’s connect
 
-**Automated Admission Module**
+- 🌐 [Portfolio](https://fahadsheikh-portfolio.netlify.app/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/muhammad-fahad-shahzad-928a74305/)
+- 📧 [Email](mailto:itsfahadsheikh01@gmail.com)
 
-The admission module is one of the largest modules in the system and was designed to automate the admission workflow.
+<div align="center">
 
-It includes functionality such as:
+### Build · Learn · Ship · Repeat 🚀
 
-* Automatic challan generation
-* Merit list generation
-* Class generation
-* Admission processing
-* Automated workflow handling
-
-**AI-Powered Timetable Generation**
-
-Another technically challenging component is the AI-powered timetable generation system.
-
-The solution uses a **.NET ML model together with the Google CP-SAT solver** to generate timetables while considering multiple academic constraints.
-
-The main challenge was not simply generating a timetable, but determining **which data and constraints should influence the scheduling process and which should not**, while attempting to avoid lecture conflicts and produce a workable academic schedule.
-
----
-
-## 💼 SkillHire
-
-### Job & Freelancing Platform
-
-**SkillHire** is a full-stack platform that combines **job management and freelancing workflows** into a single system.
-
-The platform supports two sides of the marketplace:
-
-* **Employers / Job Providers**
-* **Skill Providers / Freelancers**
-
-I designed and developed the complete project myself, including the backend, frontend, business logic, authentication, and workflow validation.
-
-**Technology Stack**
-
-`ASP.NET Core Web API` · `Entity Framework Core` · `SQL Server` · `React` · `JWT` · `Role-Based Authorization`
-
-### Key Engineering Work
-
-* Developed the complete application architecture
-* Designed employer and freelancer workflows
-* Implemented authentication and authorization
-* Built job posting and application workflows
-* Designed complex business rules and validations
-* Integrated AI-powered functionality for job matching and application automation
-
-### Most Challenging Component
-
-The most challenging part was designing the system around users who can participate in different workflows while maintaining valid business rules.
-
-For example, the system needs to consider scenarios such as whether a user who has already been hired by a company should be allowed to apply for another position within the same company.
-
-Designing and validating these scenarios required careful consideration of user states, company relationships, job applications, hiring status, and business rules.
-
-This project significantly improved my ability to think about **real-world edge cases and business logic rather than just implementing CRUD operations**.
-
----
-
-## 🌍 TripVista
-
-### AI-Powered Tour Management Platform
-
-**TripVista** is a complete tour management application that allows users to explore destinations, browse tour packages, and manage bookings.
-
-I developed the complete project myself.
-
-**Technology Stack**
-
-`ASP.NET Core MVC` · `Entity Framework Core` · `MySQL` · `Bootstrap`
-
-### Key Features
-
-* Tour package management
-* Destination management
-* Package browsing
-* Booking management
-* User management
-* Administrative workflows
-* AI-powered pricing suggestions
-* AI-powered tour recommendations
-
-### Most Challenging Component
-
-The most challenging part of TripVista was integrating an **AI model into the application**.
-
-The system uses AI to assist with:
-
-* Pricing suggestions
-* Tour recommendations
-* Budget-based travel planning
-
-This was my **first major experience integrating an AI model into a complete application**, and the project helped me understand how AI functionality can be connected with existing application workflows and business logic.
-
----
-
-## 🏭 Factory ERP Mobile Application
-
-### Offline-First Manufacturing & Business ERP
-
-Factory ERP is a mobile-based ERP system covering manufacturing, inventory, accounting, and business operations.
-
-I developed the **complete project myself**.
-
-**Technology Stack**
-
-`SQLite` · `Google Sheets API` · `Offline-First Architecture` · `FIFO Costing` · `Synchronization Engine`
-
-### Key Features
-
-* Production management
-* Purchasing
-* Sales management
-* Inventory management
-* Expense management
-* Stock adjustment
-* FIFO inventory costing
-* COGS calculation
-* Customer and supplier ledgers
-* Offline-first operation
-* Multi-user synchronization
-* Conflict resolution
-* Stock reconciliation
-
-### Most Challenging Component
-
-The most challenging part of this system was designing synchronization around **Google Sheets as the central storage system**, rather than using a traditional cloud backend such as AWS.
-
-The application needed to reliably:
-
-* Store data locally
-* Synchronize changes
-* Fetch updated data
-* Maintain consistency across users
-* Handle synchronization conflicts
-* Reconcile stock data
-
-This project gave me practical experience with **offline-first architecture, synchronization strategies, centralized data storage, and distributed data consistency**.
-
----
-
-# 💼 Professional Experience
-
-## Backend Developer Intern — Eratech
-
-**Dec 2024 – Mar 2025 · Gujranwala, Pakistan**
-
-Worked on a production business management system using .NET technologies.
-
-### Contributions
-
-* Developed and maintained multiple CRUD-based business modules
-* Worked on **Contact management**
-* Worked on **Payment-related pages**
-* Worked on **Product management**
-* Worked on **Category management**
-* Performed API integrations and database operations
-* Worked on synchronization between **desktop, web, and mobile applications**
-* Optimized SQL queries and backend operations
-* Troubleshot and resolved backend issues
-
-### What I Gained
-
-My internship gave me valuable exposure to professional software development practices.
-
-During this experience, I:
-
-* Strengthened my .NET development skills
-* Learned and worked with **Clean Architecture**
-* Improved my coding practices
-* Learned how professional development teams structure and maintain code
-* Gained experience working with production-level business workflows
-
----
-
-## 💻 Freelance Full Stack Developer — Fiverr
-
-**2023 – 2025**
-
-I worked on a variety of software development tasks for different clients, ranging from small modifications to complete system development.
-
-The work included:
-
-* Updating existing websites and applications
-* Adding new features
-* Developing new modules
-* Fixing bugs and errors
-* Redesigning existing systems
-* Improving application functionality
-* Building complete systems from scratch
-
-**52 orders completed · 34 unique clients**
-
----
-
-## 🧑‍💻 Independent Full Stack Developer
-
-**2022 – Present**
-
-Alongside professional and academic work, I have continuously developed independent projects to strengthen my software engineering skills.
-
-These projects have allowed me to work with:
-
-* Backend architecture
-* Frontend development
-* Mobile applications
-* Databases
-* Authentication
-* APIs
-* AI integration
-* Offline-first systems
-* Synchronization
-* Complex business logic
-
----
-
-# 🧠 What I Enjoy Building
-
-I particularly enjoy working on systems that involve more than simple CRUD operations.
-
-My interests include:
-
-**Complex Business Logic**
-Designing workflows, rules, validations, and edge cases that represent real-world scenarios.
-
-**Backend Architecture**
-Building structured APIs and maintainable backend systems using clean architectural principles.
-
-**Database Systems**
-Designing schemas, relationships, queries, synchronization mechanisms, and data consistency strategies.
-
-**AI Integration**
-Integrating AI into applications where it can provide useful recommendations, automation, planning, or intelligent decision support.
-
-**Offline-First Applications**
-Building systems that can continue operating locally and synchronize data reliably when connectivity is available.
-
----
-
-# 📚 Currently Focusing On
-
-* Advanced ASP.NET Core
-* .NET 10
-* Software Architecture
-* Clean Architecture
-* REST API Design
-* React & TypeScript
-* Database Design & Optimization
-* Authentication & Authorization
-* AI Integration
-* Scalable Full Stack Applications
-* Real-World Business Logic
-
----
-
-# 🎓 Education
-
-### Bachelor of Science in Information Technology (BSIT)
-
-**University of the Punjab — Gujranwala, Pakistan**
-
-**2022 – 2026**
-
----
-
-# 🤝 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad%20Fahad-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/muhammad-fahad-shahzad)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-000000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://fahadsheikh-portfolio.netlify.app/)
-
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:itsfahadsheikh01@gmail.com)
-
----
-
-### 💡 Build. Learn. Improve. Repeat.
-
-Thanks for visiting my profile! 🚀
+</div>
